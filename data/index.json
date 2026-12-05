@@ -71,20 +71,20 @@
    "vessels": 108
   },
   "202611": {
-   "rows": 62107,
-   "teu": 92113,
-   "exp_teu": 46405,
+   "rows": 62104,
+   "teu": 92107,
+   "exp_teu": 46399,
    "imp_teu": 45708,
    "vessels": 109
   },
   "202612": {
-   "rows": 8934,
-   "teu": 13100,
-   "exp_teu": 6153,
-   "imp_teu": 6947,
-   "vessels": 45
+   "rows": 11466,
+   "teu": 16999,
+   "exp_teu": 8872,
+   "imp_teu": 8127,
+   "vessels": 50
   }
  },
- "updated": "2026-12-04 09:01",
- "last_collected": "2026-12-04 00:00"
+ "updated": "2026-12-05 09:01",
+ "last_collected": "2026-12-05 00:00"
 }
