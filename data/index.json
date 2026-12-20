@@ -78,13 +78,13 @@
    "vessels": 108
   },
   "202612": {
-   "rows": 35641,
-   "teu": 52003,
-   "exp_teu": 25794,
-   "imp_teu": 26209,
-   "vessels": 86
+   "rows": 38036,
+   "teu": 55549,
+   "exp_teu": 28073,
+   "imp_teu": 27476,
+   "vessels": 88
   }
  },
- "updated": "2026-12-19 09:01",
- "last_collected": "2026-12-19 00:00"
+ "updated": "2026-12-20 09:01",
+ "last_collected": "2026-12-20 00:00"
 }
